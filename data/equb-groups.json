@@ -1,0 +1,12 @@
+[
+  {
+    "groupId": "GRP-001",
+    "groupName": "Addis Unity Equb",
+    "contributionAmount": 1000.0,
+    "frequency": "Monthly",
+    "currentCycle": 1,
+    "currentRound": 3,
+    "cycleComplete": false,
+    "active": true
+  }
+]

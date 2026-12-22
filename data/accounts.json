@@ -1,0 +1,122 @@
+[
+  {
+    "username": "admin",
+    "role": "ADMINISTRATOR",
+    "personId": "ADM-001",
+    "fullName": "Dr. Dawit Tesfaye",
+    "passwordHash": "muwLJYi49P/ezJBuWqa7WNAyB7RBC+0W+W9x19djJZk\u003d",
+    "passwordSalt": "AGCGb5qAwvIM3xAfRCkMcA\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "treasurer",
+    "role": "TREASURER",
+    "personId": "TRS-001",
+    "fullName": "Selamawit Bekele",
+    "passwordHash": "JiBsmiDZWkdtcTQZmYGZvScoej4BGeG1daP/rwJje04\u003d",
+    "passwordSalt": "AMBL6ecDuBLgi9qSVMXGhQ\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member1",
+    "role": "MEMBER",
+    "personId": "EQB-001",
+    "fullName": "Abebe Bikila",
+    "passwordHash": "7cdLhIixroj8OwcJCgmW+xRCU364C+KjmEO6QTIUhOE\u003d",
+    "passwordSalt": "bXzGSmpA/7gFM4dahl0/iQ\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member2",
+    "role": "MEMBER",
+    "personId": "EQB-002",
+    "fullName": "Tigist Alemu",
+    "passwordHash": "z6LxTJKc8vw2pZCeQZk7oPNKT3apRPJ4LUKx6zg9Ky0\u003d",
+    "passwordSalt": "p9q34zxZ9MEz7BOG7rUQjA\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member3",
+    "role": "MEMBER",
+    "personId": "EQB-003",
+    "fullName": "Yonas Mekonnen",
+    "passwordHash": "s1z0QlSSWrtBBueh0PBY54d4RPKjsyfYTTF58cwPBCE\u003d",
+    "passwordSalt": "/hJjQPJTHGGlJycLDls87g\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member4",
+    "role": "MEMBER",
+    "personId": "EQB-004",
+    "fullName": "Meron Haile",
+    "passwordHash": "GwL54Ui4TxTb/rCza3i46KQJs3BAy3JYvxHV+TPR7Q0\u003d",
+    "passwordSalt": "Qtcq4wdUcboImlgxZz9XgA\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member5",
+    "role": "MEMBER",
+    "personId": "EQB-005",
+    "fullName": "Bereket Girma",
+    "passwordHash": "HXg/O8XWHj3jdMUUg3IrJOTxO4bkijQnq2SBRP57ZEM\u003d",
+    "passwordSalt": "3eF0D2rHDQnScMzZANwJ3A\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member6",
+    "role": "MEMBER",
+    "personId": "EQB-006",
+    "fullName": "Hanna Tadesse",
+    "passwordHash": "IEuWkuYg6uCe8AG+q19LbD+6Xub87VRpI0v6GWtFGyI\u003d",
+    "passwordSalt": "krzSt+0Pm9U3XHsc+cHbBg\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member7",
+    "role": "MEMBER",
+    "personId": "EQB-007",
+    "fullName": "Solomon Kebede",
+    "passwordHash": "ZS8Jejqv2MpSsAmDLVsGv+v+Upj1o/FtgjYUlbKqL3M\u003d",
+    "passwordSalt": "esNU3LxLOHw5ZADwbfhZLA\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member8",
+    "role": "MEMBER",
+    "personId": "EQB-008",
+    "fullName": "Rahel Worku",
+    "passwordHash": "Hl2dqqfBrjglQfvEDAH6jLQkleuqxsECuyf3QJ+WHEU\u003d",
+    "passwordSalt": "YuVcQK1ZkN0iQX2PO/we9g\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member9",
+    "role": "MEMBER",
+    "personId": "EQB-009",
+    "fullName": "Daniel Assefa",
+    "passwordHash": "A3j0bgnuptSBykOlZtFguIgLwBf6VpGwN4WfMCY23o4\u003d",
+    "passwordSalt": "Q3ggPBhOroAUBFc/3eRXiw\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  },
+  {
+    "username": "member10",
+    "role": "MEMBER",
+    "personId": "EQB-010",
+    "fullName": "Bethlehem Desta",
+    "passwordHash": "zyab56D5lgOBeu5WodoAQSttaXPS0cEldHiWgXDaVws\u003d",
+    "passwordSalt": "isQSzUhdHHqO7GiWmJkjvg\u003d\u003d",
+    "iterations": 65536,
+    "active": true
+  }
+]

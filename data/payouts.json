@@ -1,0 +1,26 @@
+[
+  {
+    "payoutId": "PAY-C1R1",
+    "cycleNumber": 1,
+    "roundNumber": 1,
+    "recipientMemberId": "EQB-001",
+    "recipientMemberName": "Abebe Bikila",
+    "amount": 10000.0,
+    "policyUsed": "RandomPayoutPolicy (SecureRandom)",
+    "confirmedBy": "treasurer",
+    "payoutDate": "2026-02-28",
+    "confirmed": true
+  },
+  {
+    "payoutId": "PAY-C1R2",
+    "cycleNumber": 1,
+    "roundNumber": 2,
+    "recipientMemberId": "EQB-002",
+    "recipientMemberName": "Tigist Alemu",
+    "amount": 10000.0,
+    "policyUsed": "RandomPayoutPolicy (SecureRandom)",
+    "confirmedBy": "treasurer",
+    "payoutDate": "2026-03-31",
+    "confirmed": true
+  }
+]

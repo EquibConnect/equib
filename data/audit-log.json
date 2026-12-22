@@ -1,0 +1,119 @@
+[
+  {
+    "timestamp": "2026-12-22 12:38:30",
+    "username": "system",
+    "action": "SERVER_INIT",
+    "relatedRecordId": "GRP-001",
+    "details": "Initialized Addis Unity Equb (1000.00 ETB, Monthly) with 10 sample members.",
+    "previousHash": "GENESIS",
+    "currentHash": "d4bd7753889f39240431c2b462ea1781f57dcffd5e3b578ada2dbddaf3a1f811"
+  },
+  {
+    "timestamp": "2026-12-22 12:38:30",
+    "username": "treasurer",
+    "action": "PAYOUT_CONFIRMED",
+    "relatedRecordId": "PAY-C1R1",
+    "details": "Confirmed Round 1 payout of 10000.00 ETB to Abebe Bikila (EQB-001).",
+    "previousHash": "d4bd7753889f39240431c2b462ea1781f57dcffd5e3b578ada2dbddaf3a1f811",
+    "currentHash": "e917a8177e99f11d4dbcaa90745af8218e8ac3e2cfe7b8939e15654ec2be810a"
+  },
+  {
+    "timestamp": "2026-12-22 12:38:30",
+    "username": "treasurer",
+    "action": "PAYOUT_CONFIRMED",
+    "relatedRecordId": "PAY-C1R2",
+    "details": "Confirmed Round 2 payout of 10000.00 ETB to Tigist Alemu (EQB-002).",
+    "previousHash": "e917a8177e99f11d4dbcaa90745af8218e8ac3e2cfe7b8939e15654ec2be810a",
+    "currentHash": "311612df069cf0acc39cd032ad42a67661c464d3ba670ef49da24bb372ab627b"
+  },
+  {
+    "timestamp": "2026-12-22 12:38:34",
+    "username": "admin",
+    "action": "LOGIN_SUCCESS",
+    "relatedRecordId": "ADM-001",
+    "details": "User logged in with role ADMINISTRATOR.",
+    "previousHash": "311612df069cf0acc39cd032ad42a67661c464d3ba670ef49da24bb372ab627b",
+    "currentHash": "f0fa106959b208c30a9a8a352e5c1e32182a7bdcd992626e70d4ff675e005884"
+  },
+  {
+    "timestamp": "2026-12-22 12:38:35",
+    "username": "admin",
+    "action": "LOGOUT",
+    "relatedRecordId": "ADM-001",
+    "details": "User logged out.",
+    "previousHash": "f0fa106959b208c30a9a8a352e5c1e32182a7bdcd992626e70d4ff675e005884",
+    "currentHash": "7ee177c052c0cabb767dbaa996f0de6aedb1fa5b77839528763c9e3df201f627"
+  },
+  {
+    "timestamp": "2026-12-22 13:06:30",
+    "username": "admin",
+    "action": "LOGIN_SUCCESS",
+    "relatedRecordId": "ADM-001",
+    "details": "User logged in with role ADMINISTRATOR.",
+    "previousHash": "7ee177c052c0cabb767dbaa996f0de6aedb1fa5b77839528763c9e3df201f627",
+    "currentHash": "fe4bce7a27acb5e42050d2e7d9cd257c6b90364c526b32937131cb30bed385d0"
+  },
+  {
+    "timestamp": "2026-12-22 13:06:30",
+    "username": "admin",
+    "action": "LOGOUT",
+    "relatedRecordId": "ADM-001",
+    "details": "User logged out.",
+    "previousHash": "fe4bce7a27acb5e42050d2e7d9cd257c6b90364c526b32937131cb30bed385d0",
+    "currentHash": "8d5b5919d8c3a32bfc0e674baa93f86e8664c48f8a96214568324e4c7c4a85d9"
+  },
+  {
+    "timestamp": "2026-12-22 13:12:50",
+    "username": "admin",
+    "action": "LOGIN_SUCCESS",
+    "relatedRecordId": "ADM-001",
+    "details": "User logged in with role ADMINISTRATOR.",
+    "previousHash": "8d5b5919d8c3a32bfc0e674baa93f86e8664c48f8a96214568324e4c7c4a85d9",
+    "currentHash": "e4beeba92c9034ac8f95750e396a2864b16e7fc45f8c39246a2541655840cbf6"
+  },
+  {
+    "timestamp": "2026-12-22 13:13:08",
+    "username": "admin",
+    "action": "GROUP_UPDATED",
+    "relatedRecordId": "GRP-001",
+    "details": "Updated group \u0027Addis Unity Equb\u0027 to 1000.00 ETB (Monthly).",
+    "previousHash": "e4beeba92c9034ac8f95750e396a2864b16e7fc45f8c39246a2541655840cbf6",
+    "currentHash": "bd91d0a4307361186fdc435d3d9a73e1f2e623b266917123146b6f39be0ef92b"
+  },
+  {
+    "timestamp": "2026-12-22 13:13:10",
+    "username": "admin",
+    "action": "MEMBER_DEACTIVATED",
+    "relatedRecordId": "EQB-001",
+    "details": "Set active\u003dfalse for Abebe Bikila.",
+    "previousHash": "bd91d0a4307361186fdc435d3d9a73e1f2e623b266917123146b6f39be0ef92b",
+    "currentHash": "2974f86f0e7ca78ab8deed785e352906628823ce61310b3e2d16a6e0c386ee96"
+  },
+  {
+    "timestamp": "2026-12-22 13:13:11",
+    "username": "admin",
+    "action": "MEMBER_ACTIVATED",
+    "relatedRecordId": "EQB-001",
+    "details": "Set active\u003dtrue for Abebe Bikila.",
+    "previousHash": "2974f86f0e7ca78ab8deed785e352906628823ce61310b3e2d16a6e0c386ee96",
+    "currentHash": "835be7777796021507db3ffa08194374947b2c0cb54e812aca6f3c5f3edfb666"
+  },
+  {
+    "timestamp": "2026-12-22 13:13:12",
+    "username": "admin",
+    "action": "MEMBER_DEACTIVATED",
+    "relatedRecordId": "EQB-001",
+    "details": "Set active\u003dfalse for Abebe Bikila.",
+    "previousHash": "835be7777796021507db3ffa08194374947b2c0cb54e812aca6f3c5f3edfb666",
+    "currentHash": "8f3cba3a0cbda9c550ae4c357ef6a0d479d51520e6d765d3acee16f5bb71f72b"
+  },
+  {
+    "timestamp": "2026-12-22 13:13:13",
+    "username": "admin",
+    "action": "MEMBER_ACTIVATED",
+    "relatedRecordId": "EQB-001",
+    "details": "Set active\u003dtrue for Abebe Bikila.",
+    "previousHash": "8f3cba3a0cbda9c550ae4c357ef6a0d479d51520e6d765d3acee16f5bb71f72b",
+    "currentHash": "850ae803a230616d5b28cbf3d33dec2a4e801dc0f3d2a1a991e3676350ac66f2"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "username": "member1",
+    "active": true,
+    "joinedDate": "2026-01-05",
+    "hasReceivedPayoutInCycle": true,
+    "id": "EQB-001",
+    "fullName": "Abebe Bikila",
+    "phoneNumber": "+251-911-100001",
+    "email": "abebe@aau.edu.et"
+  },
+  {
+    "username": "member2",
+    "active": true,
+    "joinedDate": "2026-01-05",
+    "hasReceivedPayoutInCycle": true,
+    "id": "EQB-002",
+    "fullName": "Tigist Alemu",
+    "phoneNumber": "+251-911-100002",
+    "email": "tigist@aau.edu.et"
+  },
+  {
+    "username": "member3",
+    "active": true,
+    "joinedDate": "2026-01-06",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-003",
+    "fullName": "Yonas Mekonnen",
+    "phoneNumber": "+251-911-100003",
+    "email": "yonas@aau.edu.et"
+  },
+  {
+    "username": "member4",
+    "active": true,
+    "joinedDate": "2026-01-06",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-004",
+    "fullName": "Meron Haile",
+    "phoneNumber": "+251-911-100004",
+    "email": "meron@aau.edu.et"
+  },
+  {
+    "username": "member5",
+    "active": true,
+    "joinedDate": "2026-01-07",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-005",
+    "fullName": "Bereket Girma",
+    "phoneNumber": "+251-911-100005",
+    "email": "bereket@aau.edu.et"
+  },
+  {
+    "username": "member6",
+    "active": true,
+    "joinedDate": "2026-01-07",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-006",
+    "fullName": "Hanna Tadesse",
+    "phoneNumber": "+251-911-100006",
+    "email": "hanna@aau.edu.et"
+  },
+  {
+    "username": "member7",
+    "active": true,
+    "joinedDate": "2026-01-08",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-007",
+    "fullName": "Solomon Kebede",
+    "phoneNumber": "+251-911-100007",
+    "email": "solomon@aau.edu.et"
+  },
+  {
+    "username": "member8",
+    "active": true,
+    "joinedDate": "2026-01-08",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-008",
+    "fullName": "Rahel Worku",
+    "phoneNumber": "+251-911-100008",
+    "email": "rahel@aau.edu.et"
+  },
+  {
+    "username": "member9",
+    "active": true,
+    "joinedDate": "2026-01-09",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-009",
+    "fullName": "Daniel Assefa",
+    "phoneNumber": "+251-911-100009",
+    "email": "daniel@aau.edu.et"
+  },
+  {
+    "username": "member10",
+    "active": true,
+    "joinedDate": "2026-01-09",
+    "hasReceivedPayoutInCycle": false,
+    "id": "EQB-010",
+    "fullName": "Bethlehem Desta",
+    "phoneNumber": "+251-911-100010",
+    "email": "beth@aau.edu.et"
+  }
+]

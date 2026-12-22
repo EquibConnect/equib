@@ -152,3 +152,4 @@ jpackage `
 5. **Log in as `treasurer` (`Treasurer@123`)** → Click **Preview Proof**, approve `member7` (and `member5`'s pre-seeded receipt).
 6. **Open Rotation & Payouts** → Show only eligible members appear (`EQB-001` & `EQB-002` excluded), click **Start Draw** (`SecureRandom`), then **Confirm Payout**.
 7. **Live Tamper Detection Demo** → Edit one letter inside `data/members.json`, open **Audit & Security**, click **Re-verify Integrity Now** → banner turns red **`INTEGRITY WARNING`**!
+# equib

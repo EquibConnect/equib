@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+
+.env
+*.jks
+*.p12
+*.pfx
+
+data/*.json
+data/payment-proofs/
